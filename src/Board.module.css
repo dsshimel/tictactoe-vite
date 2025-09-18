@@ -1,0 +1,15 @@
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1px;
+    width: 200px;
+    height: 200px;
+    background: black;
+}
+
+.square {
+    aspect-ratio: 1 / 1;
+    background: white;
+    display: grid;
+    place-items: center;
+}
